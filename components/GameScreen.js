@@ -131,7 +131,7 @@ export default function GameScreen({ config, onGameOver }) {
         <div>
           <div className="mono text-xs tracking-widest uppercase" style={{ color: 'var(--text-dim)' }}>Score</div>
           <div
-            className={`mono text-3xl font-bold ${scorePop ? 'score-pop' : ''}`}
+            className={`mono text-2xl font-bold ${scorePop ? 'score-pop' : ''}`}
             style={{ color: 'var(--accent)' }}
           >
             {score}
@@ -172,7 +172,8 @@ export default function GameScreen({ config, onGameOver }) {
           {difficulty} · solve
         </div>
 
-        <div className="text-4xl md:text-5xl font-extrabold mb-8 tracking-tight">
+        <div className="text-3xl md:text-5xl font-extrabold mb-8 tracking-tight"
+>
           {question?.question ?? '…'}
         </div>
 

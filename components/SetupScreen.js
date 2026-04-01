@@ -13,13 +13,13 @@ const TYPES = [
 
 export default function SetupScreen({ onStart }) {
   return (
-    <div className="flex flex-col items-center justify-center min-h-screen px-4 relative z-10">
+    <div className="flex flex-col items-center justify-center min-h-screen px-4 relative z-10 overflow-x-hidden">
       {/* Logo */}
       <div className="mb-12 text-center">
         <div className="mono text-xs tracking-[0.3em] text-[var(--text-dim)] uppercase mb-3">
           Train Your Mind
         </div>
-        <h1 className="text-6xl md:text-7xl font-extrabold tracking-tight">
+        <h1 className="text-4xl md:text-7xl font-extrabold tracking-tight">
           Focus<span style={{ color: 'var(--accent)' }}>Math</span>
         </h1>
         <div
